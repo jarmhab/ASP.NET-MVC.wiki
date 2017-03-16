@@ -6,3 +6,5 @@ Nagu näha tekkis äsja lisatud sõnale alla punane joon. Selle vea saab paranda
 Hetkel peaks ekraanil olema midagi sellist:
 ![adding-controller](https://www.upload.ee/image/6790433/adding-controller.png)
 
+Lisame controllerile meetodi.
+
