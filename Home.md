@@ -1,1 +1,1 @@
-See siin on õpetus sellest, kuidas kasutada ASP.NET MVC raamistikku. Paremal ääres on näha peatükid.
+See siin on lühike õpetus sellest, kuidas alustada projektiga ASP.NET MVC raamistikku kasutades. Juhtnöörid katsetamiseks leiad [siit](https://github.com/jarmhab/ASP.NET-MVC/wiki/First-'Hello-World').
