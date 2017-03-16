@@ -2,9 +2,13 @@ Avame Visual Studio ning logime sisse oma Microsofti kontoga. Projekti loomiseks
    
 
 ![New project](https://www.upload.ee/image/6790260/new-project.png)
-* Leia ASP.NET Web Application. Võid kasutada üleval asetsevat otsinguriba.
+* Leia ASP.NET Web Application, mis kasutab Visual C# keelt. Võid kasutada üleval asetsevat otsinguriba.
 * Vali kõige uuem .NET Framework'i versioon.
 * Jälgi, et paremas ääres ei oleks linnukest kastis Application Insights.
 * Pane projektile meelepärane pealkiri.
 * Vali kaust, kuhu soovid projektifaile hakata salvestama.
+
+Järgnevas aknas valime ASP.NET 4.6.1 Templates hulgast **Empty** template'i. Pane kindlasti linnuke MVC nimelisse kasti. Jälgi, et ei oleks linnukest kastis Host in the cloud.
+
+![Creating](https://www.upload.ee/image/6790298/creating.png)
 
