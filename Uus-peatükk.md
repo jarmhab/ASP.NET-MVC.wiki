@@ -1,0 +1,1 @@
+Kui vaatad Visual Studio Solution Exploreris oma projekti, siis näed, et siin ei ole ühtegi HTML lehekülge. See on nii, sest MVC ei kasutagi HTML faile lehekülgede kuvamiseks. Ta kasutab lehekülgede näitamiseks hoopis _Controller_'id ja _View_'d.
