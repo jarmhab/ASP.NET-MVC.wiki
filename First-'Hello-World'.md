@@ -14,7 +14,7 @@ Järgnevas aknas valime ASP.NET 4.6.1 Templates hulgast **Empty** template'i. Pa
 
 Kui sinu ekraanil ka selline aken avaneb, siis oled edukalt projekti loomisega hakkama saanud. Hea töö!
 
-Ekraani keskel üleval servas on roheline _play_ nupp. Seal saad valida, millist brauserit soovid lehekülje kuvamiseks kasutada. Selle peale vajutades laeb Visual Studio meie lehekülje ja kuvab selle meie valitud brauseris.
+Ekraani keskel üleval servas on roheline _play_ nupp. Seal saad valida, millist brauserit soovid lehekülje kuvamiseks kasutada. Selle peale vajutades laeb Visual Studio meie lehekülje ja kuvab selle meie valitud brauseris.   
 ![play](https://www.upload.ee/image/6790792/play-button.png)   
 Minul näitab mingit errorit. Kui vaatad natuke Solution Exploreris ringi, siis näed, et ühtegi HTML'i laadset lehekülge ei eksisteeri. See on nii, sest MVC kasutab lehekülgede kuvamiseks kombinatsiooni Controller'itest ja View'dest.
 **Teeme Controlleri.**
