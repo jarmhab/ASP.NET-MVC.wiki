@@ -12,3 +12,5 @@ Järgnevas aknas valime ASP.NET 4.6.1 Templates hulgast **Empty** template'i. Pa
 
 ![Creating](https://www.upload.ee/image/6790298/creating.png)
 
+Kui sinu ekraanil ka selline aken avaneb, siis oled edukalt projekti loomisega hakkama saanud. Hea töö!
+
