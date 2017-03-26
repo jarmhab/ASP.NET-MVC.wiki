@@ -21,7 +21,7 @@ Minul näitab 404 errorit. Kui vaatad natuke Solution Exploreris ringi, siis nä
 Visual Studio Solution Exploreri all on kaust nimega Controllers. Hea tava on, et kõik controllerid asuvad seal kaustas.
 **Parem klõps Controllers kaustal -> Add -> Controller**   
 Seejärel pane oma kontrollerile nimi. **Kohustuslik** on, et see nimi lõppeks sõnaga **Controller**. Näiteks: HomeController.   
-Et meie controller töötaks korrektselt, siis peame klassinimele lisama **: Controller**.   
+Muudame äsja tehtud kontrolleri sees olevat meetodit, et saaksime mingi tervituse brauserist kätte.
+[](https://www.upload.ee/image/6831513/controller-method.png)
 
-Lisame controllerile meetodi. See näeb välja selline:   
-![controller-method](https://www.upload.ee/image/6790856/controller-method.png)
+
