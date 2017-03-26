@@ -18,7 +18,7 @@ Ekraani keskel üleval servas on roheline _play_ nupp. Seal saad valida, millist
 ![play](https://www.upload.ee/image/6790792/play-button.png)   
 Minul näitab mingit errorit. Kui vaatad natuke Solution Exploreris ringi, siis näed, et ühtegi HTML'i laadset lehekülge ei eksisteeri. See on nii, sest MVC kasutab lehekülgede kuvamiseks kombinatsiooni Controller'itest ja View'dest. Meil neid veel pole.   
 **Teeme Controlleri.**
-Visual Studio Solution Exploreri all kaust nimega Controllers. Hea tava on, et kõik controllerid asuvad seal kaustas.
+Visual Studio Solution Exploreri all on kaust nimega Controllers. Hea tava on, et kõik controllerid asuvad seal kaustas.
 **Parem klõps Controllers kaustal -> Add -> Class**   
 Järgnevas aknas tuleb valida Class ning sellele mingi nimi panna. **Kohustuslik** on, et see nimi lõppeks sõnaga **Controller**. Näiteks: MyProjectController.   
 Et meie controller töötaks korrektselt, siis peame klassinimele lisama **: Controller**. 
