@@ -22,6 +22,4 @@ Visual Studio Solution Exploreri all on kaust nimega Controllers. Hea tava on, e
 **Parem klõps Controllers kaustal -> Add -> Controller**   
 Seejärel pane oma kontrollerile nimi. **Kohustuslik** on, et see nimi lõppeks sõnaga **Controller**. Näiteks: HomeController.   
 Muudame äsja tehtud kontrolleri sees olevat meetodit, et saaksime mingi tervituse brauserist kätte.
-[](https://www.upload.ee/image/6831513/controller-method.png)
-
-
+![](https://www.upload.ee/image/6831513/controller-method.png)
